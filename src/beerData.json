@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Harnaś",
+    "type": "Lager",
+    "sweetness": 3,
+    "bitterness": 8,
+    "alcohol": 6.5,
+    "description": "Posiada wyrazisty, chmielowy smak i zapach.",
+    "image": "/src/assets/beers/harnas.png"
+  },
+  {
+    "id": 2,
+    "name": "Żywiec",
+    "type": "Pilsner",
+    "sweetness": 4,
+    "bitterness": 6,
+    "alcohol": 5.6,
+    "description": "Klasyczne polskie piwo o łagodnym smaku i złocistym kolorze.",
+    "image": "/src/assets/beers/zywiec.png"
+  },
+  {
+    "id": 3,
+    "name": "Perła Chmielowa",
+    "type": "Jasne Pełne",
+    "sweetness": 2,
+    "bitterness": 9,
+    "alcohol": 6.2,
+    "description": "Intensywnie chmielowe piwo z wyrazistym, gorzkim smakiem.",
+    "image": "/src/assets/beers/perla.png"
+  },
+  {
+    "id": 4,
+    "name": "Lech Premium",
+    "type": "Lager",
+    "sweetness": 5,
+    "bitterness": 4,
+    "alcohol": 5.2,
+    "description": "Orzeźwiające piwo o delikatnym smaku i przyjemnym aromacie.",
+    "image": "/src/assets/beers/lech.png"
+  },
+  {
+    "id": 5,
+    "name": "Tyskie Gronie",
+    "type": "Lager",
+    "sweetness": 4,
+    "bitterness": 5,
+    "alcohol": 5.6,
+    "description": "Tradycyjne polskie piwo o zbalansowanym smaku.",
+    "image": "/src/assets/beers/tyskie.png"
+  },
+  {
+    "id": 6,
+    "name": "Tatra Jasne Pełne",
+    "type": "Lager",
+    "sweetness": 6,
+    "bitterness": 3,
+    "alcohol": 5.8,
+    "description": "Soldiny i orzeźwiający lager z delikatną goryczką.",
+    "image": "/src/assets/beers/tatra.png"
+  }
+]
